@@ -1,29 +1,25 @@
 {
-  "version": "2.20.1",
-  "releasedAt": "2026-11-27T07:15:29.593Z",
+  "version": "2.28.2",
+  "releasedAt": "2026-12-08T08:19:47.702Z",
   "changelog": [
-    "修复领料看板把待退/处理中退料提前冲减净领用的问题：现在只有仓管确认的已退料单才按实退数量计入退料量和净领用，待确认退料只显示单据数",
-    "入库拆筐支持同一现有物料加入多行：搜索列表可再次加入，明细行可“再加一筐”，系统自动避开已占用目标筐；数据层会阻止两行写回同一仓位，避免看起来拆筐实际没拆",
-    "调拨冲销收紧旧单校验：旧版调拨入库单缺少来源流水标识时直接阻止冲销；按行号严格对应来源出库行，多行缺行号不再猜测，并校验本次回补不超过原出库数量",
-    "修复入库归档只按时间判断补推的问题：先比较红冲状态优先级，再比较时间；同时间但内容不同也会补推，保证本机已冲销状态能同步到云端和其他设备",
-    "领料单合并增加状态优先级：已发料/已退料不会被时钟更晚的旧“部分发料/拒绝/取消”缓存覆盖，减少多机时钟偏差导致的单据回滚",
-    "修复入库归档行号使用当前数组序号的问题：冲销按归档原行号写回，流水行缺失或乱序时也能与来源调拨行一一对应",
-    "更新两条过期 E2E 用例：管理员重启后会自动弹出仓库管理员登录框，切系统管理员前先取消弹窗；新增退料统计与终态合并单元测试，并修正统计测试的运行时导入入口，当前 87 项单测全部通过",
-    "版本升至 2.20.1；typecheck、lint、87 项单元测试和完整 Playwright E2E（43 项）、桌面/手机/Electron 构建均通过"
+    "领料员桌面端拆成“领料申请 / 我的记录 / 常用模板”三个独立主界面，记录和模板不再挤在同一个表单页",
+    "手机网页领料端改为紧凑布局：页头压到约 81px，搜索与“可用”筛选同排，物料卡合并编码、仓位和库存信息，390×844 首屏可同时看到 6 项以上物料",
+    "手机清单把包数与散件改为左右并排，已选清单改为底部紧凑浮条；记录页统计收进标题下方，记录卡缩短并可直接看到需求/提交时间",
+    "版本升至 2.28.2；桌面安装包与网页版已重新构建，桌面三页导航、手机端 360/390/430 宽预览和打包态启动已验证"
   ],
   "installer": {
-    "fileName": "仓库货架管理 Setup 2.20.1.exe",
-    "size": 122040341,
-    "sha256": "645d195d08489adbe0c8a333fd671d9b3ff97d36bf1a79783c25d5b8b18a51b1",
+    "fileName": "仓库货架管理 Setup 2.28.2.exe",
+    "size": 122228536,
+    "sha256": "04907f73d7fe58ec2962d781df1eb1029eddd174ac56e0b50ff714854e0cb3fc",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.20.1/warehouse-shelf-manager-setup-2.20.1.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/799398801",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.28.2/warehouse-shelf-manager-setup-2.28.2.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/849476522",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.20.1/warehouse-shelf-manager-setup-2.20.1.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.20.1/warehouse-shelf-manager-setup-2.20.1.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.20.1/warehouse-shelf-manager-setup-2.20.1.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.28.2/warehouse-shelf-manager-setup-2.28.2.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.28.2/warehouse-shelf-manager-setup-2.28.2.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.28.2/warehouse-shelf-manager-setup-2.28.2.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "/GFPcqKTULvYZd5xwliIYVt6pp07dKx87nFUJX04cpU9bdNnoSd/pOVAyY921aneridU+Ft6sRD7CiDj9cmLAA=="
+  "signature": "uBI6eYTJDnbXPWBynXy9mq1o8CUJA4+Wav3A08t/tjBeaOuJ8VLSW4YjZILel5bKNuGsouj+2AhMtgD7oicDCQ=="
 }
