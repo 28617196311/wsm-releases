@@ -1,24 +1,25 @@
 {
-  "version": "2.28.4",
-  "releasedAt": "2026-12-10T00:16:22.953Z",
+  "version": "2.28.5",
+  "releasedAt": "2026-12-10T02:39:39.423Z",
   "changelog": [
-    "领料员桌面端三个主界面的左上角小标题（领料申请 / 领料记录 / 常用模板）移除，页面直接从问候语或主标题开始，减少重复占位",
-    "领料工作台页头、三主界面导航、档案和切换身份均保留，原有领料流程与数据结构不变",
-    "版本升至 2.28.4；桌面安装包与网页版重新构建，更新清单重新签名"
+    "领料单工单号默认按当天日期生成“YY-MM-DD-随机三位数字”，例如 26-12-10-123，新建领料单时自动填入",
+    "桌面端和手机网页端统一该规则；手动改过的工单号会保留，空表单不会因默认工单号被误判为已填写草稿",
+    "提交成功、切换仓库或切换档案后会重新生成默认工单号，原有领料流程和数据结构不变",
+    "版本升至 2.28.5；桌面安装包与网页版重新构建，更新清单重新签名"
   ],
   "installer": {
-    "fileName": "仓库货架管理 Setup 2.28.4.exe",
-    "size": 122221761,
-    "sha256": "08288eb44b0b03b39ac9bd77271aea0ac86f72c39c6e0243bd437ba116e93444",
+    "fileName": "仓库货架管理 Setup 2.28.5.exe",
+    "size": 122222888,
+    "sha256": "4696a65fc4ffa1dfeb5b52ee65e9d6bc04a2d6e413f7c9300470e1fb92efba41",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.28.4/warehouse-shelf-manager-setup-2.28.4.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/857885460",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.28.5/warehouse-shelf-manager-setup-2.28.5.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/858327054",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.28.4/warehouse-shelf-manager-setup-2.28.4.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.28.4/warehouse-shelf-manager-setup-2.28.4.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.28.4/warehouse-shelf-manager-setup-2.28.4.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.28.5/warehouse-shelf-manager-setup-2.28.5.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.28.5/warehouse-shelf-manager-setup-2.28.5.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.28.5/warehouse-shelf-manager-setup-2.28.5.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "cg+ZMGWuTqryOjhDKthMGJOmKuQck+lqiNUGSf0+8B9jzZKATM90KO/bNjo+pD3MIGVFTY5sdulC80lgmaanDA=="
+  "signature": "WZ9OuSXLBttZ5tQEL2xJI9bsiIAnTILNGObDUXKGFlacCkQVuQbQoOKkw+2ga/5++oaZNtpfBJPtPV3MaCloDg=="
 }
