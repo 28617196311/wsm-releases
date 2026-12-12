@@ -1,26 +1,25 @@
 {
-  "version": "2.33.1",
-  "releasedAt": "2026-12-12T07:56:38.187Z",
+  "version": "2.33.2",
+  "releasedAt": "2026-12-12T08:04:38.324Z",
   "changelog": [
-    "撤销 2.33.0 在卡片、表格、平面图、巡检、检查台、矩阵六个视图里新增的「新建货架」和「添加物料」入口，恢复旧版界面",
-    "恢复货架行内「添加物料」的居中弹窗：空行点添加时自动建默认筐并带入仓位号，多筐行可先选目标筐",
-    "移除右侧添加物料抽屉及其连续录入逻辑，避免入口按钮挤压卡片标题、表格操作列和各视图工具条",
-    "顶部「添加物品」、管理菜单「添加货架」和空仓「添加第一个货架」保持不变",
-    "版本升至 2.33.1；桌面安装包与网页版重新构建"
+    "卡片视图恢复宽屏三列布局，修复 2.33.1 中货架卡片被压成四列后名称换行、统计与图标挤在一起的问题",
+    "六个视图的「新建货架」「添加物料」新入口全部移除，恢复 2.33.0 之前的工具条、表尾和卡片按钮布局",
+    "保留旧版行内「添加物料」居中弹窗：从目标行或筐打开，仓位号自动带入，空行自动创建默认筐",
+    "版本升至 2.33.2；桌面安装包与网页版重新构建"
   ],
   "installer": {
-    "fileName": "仓库货架管理 Setup 2.33.1.exe",
-    "size": 122480605,
-    "sha256": "c9ecb6dd16ccac7cb8142d2ec41acd0a896bf73902be26dffd245d8cb50523d2",
+    "fileName": "仓库货架管理 Setup 2.33.2.exe",
+    "size": 122480667,
+    "sha256": "4a5c2825b0290cb194be24acd4bb7fc063349d69e3e4df40b873f6895e576ab3",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.33.1/warehouse-shelf-manager-setup-2.33.1.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/869162636",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.33.2/warehouse-shelf-manager-setup-2.33.2.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/869183785",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.33.1/warehouse-shelf-manager-setup-2.33.1.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.33.1/warehouse-shelf-manager-setup-2.33.1.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.33.1/warehouse-shelf-manager-setup-2.33.1.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.33.2/warehouse-shelf-manager-setup-2.33.2.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.33.2/warehouse-shelf-manager-setup-2.33.2.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.33.2/warehouse-shelf-manager-setup-2.33.2.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "qLWmuMAm/bFFBxQG12QAe0FQIIZfOWh1gR3K7UOVYvaJy1n1fBOhFJw0MC/6WhIHamOmUOmQ7SnexCEpZPxqCw=="
+  "signature": "7IsGMSXpjmKXJyAsXbTz2ZavBowloqM4GqZ7lVufBkiboRMiZoEarRlZbvoFoaZiRtKRqjfzmAwjZUS0zBvZBg=="
 }
