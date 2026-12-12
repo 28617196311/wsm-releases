@@ -1,23 +1,25 @@
 {
-  "version": "2.32.1",
-  "releasedAt": "2026-12-12T05:31:00.141Z",
+  "version": "2.32.2",
+  "releasedAt": "2026-12-12T05:50:26.901Z",
   "changelog": [
-    "桌面端主窗口改为固定全屏启动，不再以最大化窗口打开，仓库看板直接占满屏幕",
-    "版本升至 2.32.1；桌面安装包重新构建"
+    "取消桌面端启动强制全屏，恢复为启动后最大化窗口，保留系统标题栏和任务栏",
+    "仓库平面图改为全宽铺满，并随窗口高度撑满左右和下方剩余空间，不再固定 520px 高",
+    "平面图以外的卡片、表格等视图保持原居中宽度，避免无谓拉伸",
+    "版本升至 2.32.2；桌面安装包重新构建"
   ],
   "installer": {
-    "fileName": "仓库货架管理 Setup 2.32.1.exe",
-    "size": 122480124,
-    "sha256": "a5c6599401401c0aa2b7807003e7bd6ae3d213ba556a9b89613871625f7eaba5",
+    "fileName": "仓库货架管理 Setup 2.32.2.exe",
+    "size": 122480377,
+    "sha256": "41b19d7fcdd7060d2d68f05580a20374105dff98bccc3b429648bc2a7c8ad070",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.32.1/warehouse-shelf-manager-setup-2.32.1.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/868748265",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.32.2/warehouse-shelf-manager-setup-2.32.2.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/868802290",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.32.1/warehouse-shelf-manager-setup-2.32.1.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.32.1/warehouse-shelf-manager-setup-2.32.1.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.32.1/warehouse-shelf-manager-setup-2.32.1.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.32.2/warehouse-shelf-manager-setup-2.32.2.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.32.2/warehouse-shelf-manager-setup-2.32.2.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.32.2/warehouse-shelf-manager-setup-2.32.2.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "OA67nl9eob/ry0WNCn9CNTBCfopun51Y9ErB0/s8WYHDtybPM8FRCfRgKZ36IjCycIOBdhv3AG6UMnV1V6zICQ=="
+  "signature": "/HZJR7rcxxkNJOAJS68NGNWgVFEuXV20Io3V45ZSosrjsaq6M/dkmVlDHgAgPFyK4dnrBKx658zRDsKmyKrYBw=="
 }
