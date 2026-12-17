@@ -1,25 +1,25 @@
 {
-  "version": "2.55.5",
-  "releasedAt": "2026-12-17T03:35:37.011Z",
+  "version": "2.55.6",
+  "releasedAt": "2026-12-17T03:47:08.430Z",
   "changelog": [
-    "选仓页仓库卡片新增「领用」快捷按钮：无需进入仓库，点击即可打开领用窗口",
-    "领用窗口主区域支持直接拖入《物品领用单》图片（或点击选择图片），自动识别「型号规格」「数量」两列并先预览确认，确认后点「提交领用」扣减库存",
-    "领用记录独立归类为用途「领用」，保留原始领用单图片、领用单号、领用人及流水；在「领用记录」中可查看原图、整单撤回和按行撤回，支持多行数量与 6 位数量",
-    "版本升至 2.55.5；系统管理端保持 2.39.5"
+    "修复取消识别、重新选图或移除识别最后一行后，仍可能把之前那张已取消的领用单原图附到手动添加的领用/出库单上的问题",
+    "统一领用/出库窗口文案：出库模式下数量列、搜索框和历史记录正确显示「出库数量」「领料人」；领用模式下统一显示「领用数量」「领用人」",
+    "补强领用记录兼容：旧流水或归档缺失时也能按「领用 ·」备注还原为领用记录；领用提交固定按用途「领用」写入",
+    "版本升至 2.55.6；系统管理端保持 2.39.5"
   ],
   "installer": {
-    "fileName": "仓库货架管理 Setup 2.55.5.exe",
-    "size": 195841464,
-    "sha256": "a575bfd6dd384d098e624164f37b11c86941a0a5b8ca6a110bccd068db16f28b",
+    "fileName": "仓库货架管理 Setup 2.55.6.exe",
+    "size": 195842221,
+    "sha256": "77442601182c5699bd5034f59b955206b8060554f005be96eccba9e895f6f2e1",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.55.5/warehouse-shelf-manager-setup-2.55.5.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/893800667",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.55.6/warehouse-shelf-manager-setup-2.55.6.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/893837738",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.55.5/warehouse-shelf-manager-setup-2.55.5.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.55.5/warehouse-shelf-manager-setup-2.55.5.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.55.5/warehouse-shelf-manager-setup-2.55.5.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.55.6/warehouse-shelf-manager-setup-2.55.6.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.55.6/warehouse-shelf-manager-setup-2.55.6.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.55.6/warehouse-shelf-manager-setup-2.55.6.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "1atv7Kj3fQI4FmHSGhiqSX6li+Cc2JLUv8mQEQp2HFuRgYmut8Tfy9M9fOUMNfC5Pl+kO2ykjFFBv/wfbyBNBQ=="
+  "signature": "TiBOMg1c7zv71GPJUXMuT9hFd3UahBCxHAcxIBXAudAL9PLmzA31OAFY4WLJP6gkALzGd/kBnGnpdy9jhiteBw=="
 }
