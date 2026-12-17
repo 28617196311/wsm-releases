@@ -1,26 +1,25 @@
 {
-  "version": "2.55.0",
-  "releasedAt": "2026-12-17T00:13:04.445Z",
+  "version": "2.55.2",
+  "releasedAt": "2026-12-17T00:44:34.764Z",
   "changelog": [
-    "领料员手机端新增「拍照领料」：选料页可拍照或选图上传纸质《物品领用单》，主机离线 OCR 识别「型号规格/编码 + 数量」，竖拍照片自动转正，识别结果先预览确认再提交，不跳过确认直接领料",
-    "识别预览中逐行匹配仓库物料并显示库存与可用量：涂改或低置信行黄色高亮提示核对，数量可手动修改或删除行，缺料、未匹配行和部门缺失都会明确提示，确认后生成领料单并随单附上纸质原单照片",
-    "OCR 增强：支持墨团涂改数量二次识别（如 1040558 数量由误识别 86 修正为 6），数量格出现汉字等异常标记为需核对，编码候选精确匹配减少错配",
-    "发料端全端展示纸质原单：桌面端发料工作台队列与详情、仓管网页版电脑/手机发料台均显示「拍照领料」标记、原单缩略图与黄色需核对行提示，支持大图查看、旋转、缩放和下载",
-    "版本升至 2.55.0；系统管理端保持 2.39.5"
+    "修复安装包缺失 OCR 运行库导致手机「拍照领料」报错「Cannot find package '@gutenye/ocr-node'」的问题，安装后纸质领料单识别恢复可用",
+    "增强领用单数量识别：OCR 整行合并多列文字时也能准确定位数量单元格，并按表格横线对齐行边界，手写单竖线「1」可自动识别为 1",
+    "优化涂改提示误报：数量后的单位列文字和备注列说明不再被误判为数量涂改，仅对真正异常的内容提示核对原单",
+    "版本升至 2.55.2；系统管理端保持 2.39.5"
   ],
   "installer": {
-    "fileName": "仓库货架管理 Setup 2.55.0.exe",
-    "size": 150082186,
-    "sha256": "f66b21b875e1d710fde3ccfa2790f1046d5f65009be0bc33cd884c49c1c54571",
+    "fileName": "仓库货架管理 Setup 2.55.2.exe",
+    "size": 195835929,
+    "sha256": "de7a9bf18e46ead880ef6a402369c7cba53aaa15e08efafab2eac256bd440064",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.55.0/warehouse-shelf-manager-setup-2.55.0.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/893116715",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/v2.55.2/warehouse-shelf-manager-setup-2.55.2.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/893220335",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.55.0/warehouse-shelf-manager-setup-2.55.0.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.55.0/warehouse-shelf-manager-setup-2.55.0.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.55.0/warehouse-shelf-manager-setup-2.55.0.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/v2.55.2/warehouse-shelf-manager-setup-2.55.2.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/v2.55.2/warehouse-shelf-manager-setup-2.55.2.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/v2.55.2/warehouse-shelf-manager-setup-2.55.2.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "6WH0qoAQJiNT/4jqHEpLh7MrTE3P1BJDhC3S0A6zCHjU4pu9fiMKVBl/QlA76k4ZKk9jnjn0ZuHMGb5mPA8RDQ=="
+  "signature": "XZId0Uj/A9/sZmmFnZSy5creLVxDCtC+hw61MUkmou/bpa34bqb++dDzkoE1I2ZC8E14gy0PhZt3/ZRAoN6fBQ=="
 }
