@@ -1,24 +1,25 @@
 {
-  "version": "2.40.0",
-  "releasedAt": "2026-12-18T00:34:57.108Z",
+  "version": "2.40.1",
+  "releasedAt": "2026-12-18T00:52:33.994Z",
   "changelog": [
-    "系统管理端升级为主程序：安装包内置完整主机服务、同步中枢、管理 API、手机网页、仓管网页、备份恢复、版本回滚与 OCR 运行时，不再需要单独安装的桌面端主机程序",
-    "原有仓库数据目录、同步记录、附件、账号和备份全部沿用，安装后数据不丢失；仓库货架管理桌面端仍可作为独立客户端连接系统管理端",
-    "管理端更新与回滚改为系统管理端安装包；更新安装时管理窗口会随内置主机一起退出，避免占用程序文件"
+    "修复系统管理端内置主机与仓库货架管理桌面客户端同时运行时争抢同一份浏览器缓存，导致隐藏执行器写本地缓存失败、网页发料/退料指令可能无法及时消费的问题",
+    "内置主机的会话缓存改放到独立目录，仓库数据、同步中枢、账号和备份仍沿用原数据目录，不影响现有数据",
+    "托盘菜单“重启主机服务”会等旧主机真正退出后再启动新主机，避免重启后短时连接失败",
+    "发布脚本默认发布目标改为系统管理端主程序，避免误用桌面端安装包覆盖主程序更新清单"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.40.0.exe",
-    "size": 196213500,
-    "sha256": "ad1d0c015df53bc3bda43ddb2d61dfc9eefe66a0661bcc6f3d03475d2060498f",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.40.1.exe",
+    "size": 196211865,
+    "sha256": "e2f230ed1d591f6dc711cf7b60a75c8aaae430b60f65a3ad054c253c3d36462d",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.0/warehouse-admin-console-setup-2.40.0.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/898571748",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.1/warehouse-admin-console-setup-2.40.1.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/898632490",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.0/warehouse-admin-console-setup-2.40.0.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.0/warehouse-admin-console-setup-2.40.0.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.0/warehouse-admin-console-setup-2.40.0.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.1/warehouse-admin-console-setup-2.40.1.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.1/warehouse-admin-console-setup-2.40.1.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.40.1/warehouse-admin-console-setup-2.40.1.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "GsXnwZexi0pOcNAmwj9FFfBpgnuo3WPrFZRQx1aJ6PM4/5qJ8Lg5vUWBojKJMT3cel+RvBgmHywvLszbuaqiDA=="
+  "signature": "XWJrJc9n4i+bHAxGVMsAUIB1YomOMNIxWsPNG4CF6RqihpYBw0AvopU1wbGLBMr9mjTHRgp0FBYyXDmGxTcHDA=="
 }
