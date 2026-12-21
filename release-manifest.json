@@ -1,25 +1,23 @@
 {
-  "version": "2.43.0",
-  "releasedAt": "2026-12-21T00:19:07.249Z",
+  "version": "2.44.0",
+  "releasedAt": "2026-12-21T00:54:32.178Z",
   "changelog": [
-    "同步更新内置主机与 OCR 识别服务：拍照领料与单据识别只使用当前仓库的货架候选，按账号仓库权限校验，跨仓确认不生效，避免其他仓库物料串配",
-    "OCR 学习缓存按仓库独立存储和应用：别名、词汇样本和确认记录必须命中当前仓库候选，不再使用跨仓共享桶",
-    "优化刀具规格识别：兼容多种乘号写法与乘号两侧空格，支持长规格刀具备选参与匹配",
-    "系统管理端升至 2.43.0，对应仓库货架管理、仓库查询端、仓库领料端 2.61.0"
+    "同步更新内置作业端：入库识别预览支持输入编码 / 规格 / 名称 / 仓位搜索选择本仓现有物料，保留按新物料入库入口，并修复匹配多个候选时下拉框显示错位",
+    "系统管理端升至 2.44.0，对应仓库货架管理、仓库查询端、仓库领料端 2.62.0"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.43.0.exe",
-    "size": 196252385,
-    "sha256": "eb4d38bbd9137fd4951f363813ab804b7d0323c3fa5d798b65e6f0d850c6204c",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.44.0.exe",
+    "size": 196252517,
+    "sha256": "863e68b9daa608241a58b6f529aea98d1b264e19e9810bae0fad2b08cb4a4827",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.43.0/warehouse-admin-console-setup-2.43.0.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/913173767",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.44.0/warehouse-admin-console-setup-2.44.0.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/913285553",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.43.0/warehouse-admin-console-setup-2.43.0.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.43.0/warehouse-admin-console-setup-2.43.0.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.43.0/warehouse-admin-console-setup-2.43.0.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.44.0/warehouse-admin-console-setup-2.44.0.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.44.0/warehouse-admin-console-setup-2.44.0.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.44.0/warehouse-admin-console-setup-2.44.0.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "dhohWjrr6JRp5qX8FfI8ngD/e5cshCojNAZ2ZInURQ2ut92VfL088yQWwqnBLJAlkB/grfIJJjPlKoefckGaCQ=="
+  "signature": "q2yIsWuJ+3xjdk2dgcFC0u06GLFj/yWQ3/xfdxcy7V6tRBZDhzGjbX63mysY78TJR41wRI7kXN74AavQ4na8DQ=="
 }
