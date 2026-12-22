@@ -1,23 +1,23 @@
 {
-  "version": "2.48.1",
-  "releasedAt": "2026-12-22T03:53:39.396Z",
+  "version": "2.48.2",
+  "releasedAt": "2026-12-22T04:11:22.699Z",
   "changelog": [
-    "同步最新真实界面视觉：内置仓管工作台、领料端和登录页升级深青品牌顶栏与分栏登录卡片，网页仓管端顶栏升级为深青渐变品牌栏",
-    "系统管理端升至 2.48.1，对应仓库货架管理、仓库查询端、仓库领料端 2.66.1"
+    "同步深色模式适配修复：工作台、领料端、待检仓和登录页在深色模式下保持清晰可读，筛选下拉选项与库存统计图标块同步适配",
+    "系统管理端升至 2.48.2，对应仓库货架管理、仓库查询端、仓库领料端 2.66.2"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.48.1.exe",
-    "size": 196271477,
-    "sha256": "50b0c775d3598479bb0fa73916bf78f9b69b8f36b85af6b9cf214ffe52c4004c",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.48.2.exe",
+    "size": 196272706,
+    "sha256": "09de3764b87996eb94d6058d549fe0fe0adb8cae7d69cd96d6d31dd953ae2fa3",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/919393715",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.2/warehouse-admin-console-setup-2.48.2.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/919465157",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.2/warehouse-admin-console-setup-2.48.2.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.2/warehouse-admin-console-setup-2.48.2.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.2/warehouse-admin-console-setup-2.48.2.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "D2f6i6MenJoxJ6TuJ7cUAB4sXVINlVA8L3rhRLhReSEeK+SJ9J1UjN794n7U5NBobzoXC3Kd65YyQ2xM4W9aAw=="
+  "signature": "xnY4Wt3hiYshNJn6DMMT2D8p6Vf5bwFkktxBwSvXCMYKggp53U2tUW1QWX7oXQ3IL/gpnoTF9OxVI20jTeMtDw=="
 }
