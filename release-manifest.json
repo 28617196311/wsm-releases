@@ -1,24 +1,23 @@
 {
-  "version": "2.48.0",
-  "releasedAt": "2026-12-22T03:13:08.188Z",
+  "version": "2.48.1",
+  "releasedAt": "2026-12-22T03:53:39.396Z",
   "changelog": [
-    "系统管理端界面升级为「清爽青瓷」高内容占比视觉：侧栏收窄到 178px、顶栏压缩到 50px、内容区铺满宽度并压缩卡片与表格留白",
-    "同步更新内置作业端、手机领料网页版与仓管网页版：统一薄荷纸底与青瓷主色，压缩侧栏、顶栏、卡片和按钮密度，网页发料详情页放宽显示区域",
-    "系统管理端升至 2.48.0，对应仓库货架管理、仓库查询端、仓库领料端 2.66.0"
+    "同步最新真实界面视觉：内置仓管工作台、领料端和登录页升级深青品牌顶栏与分栏登录卡片，网页仓管端顶栏升级为深青渐变品牌栏",
+    "系统管理端升至 2.48.1，对应仓库货架管理、仓库查询端、仓库领料端 2.66.1"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.48.0.exe",
-    "size": 196269562,
-    "sha256": "4a4490e4bb56734fbec03ae1cd315141bd3596a5aa0705dc8f5b1db90cad4f4e",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.48.1.exe",
+    "size": 196271477,
+    "sha256": "50b0c775d3598479bb0fa73916bf78f9b69b8f36b85af6b9cf214ffe52c4004c",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.0/warehouse-admin-console-setup-2.48.0.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/919243242",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/919393715",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.0/warehouse-admin-console-setup-2.48.0.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.0/warehouse-admin-console-setup-2.48.0.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.0/warehouse-admin-console-setup-2.48.0.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.48.1/warehouse-admin-console-setup-2.48.1.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "GPXTUwoT41kYzjywOEsvTUTZEqjRhHlD/i0HDuSKuiItA8ynyqTnN6mRf1wCT1dCNF/Jumjwj8526KFczsPqAQ=="
+  "signature": "D2f6i6MenJoxJ6TuJ7cUAB4sXVINlVA8L3rhRLhReSEeK+SJ9J1UjN794n7U5NBobzoXC3Kd65YyQ2xM4W9aAw=="
 }
