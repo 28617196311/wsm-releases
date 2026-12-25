@@ -1,25 +1,23 @@
 {
-  "version": "2.52.0",
-  "releasedAt": "2026-12-25T00:11:26.915Z",
+  "version": "2.52.1",
+  "releasedAt": "2026-12-25T01:20:27.361Z",
   "changelog": [
-    "同步内置最新 2.72.0 桌面端、手机端与网页仓管端页面，包含本轮性能优化与异步刷新边界修复",
-    "手机端按数据变化定向刷新、网页仓管端实时推送并去轮询；桌面端按页面拆包、启动并行化、长列表分批渲染与本地存储写入合并",
-    "修复退出登录、被顶号或切换仓库时，在途刷新请求可能回写旧数据或造成仓库回退的问题",
-    "系统管理端升至 2.52.0（内置最新 2.72.0 桌面端、手机端与网页仓管端页面）"
+    "同步最新 OCR 识别优化：色粉入库单按 金额÷单价 核对数量并提示异常，修复 1L 误识别与编码 7/T 误读漏行，未识别数量明确标记待补填",
+    "系统管理端升至 2.52.1（内置最新 2.72.1 桌面端、手机端与网页仓管端页面）"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.52.0.exe",
-    "size": 196304747,
-    "sha256": "03756da9e5e9e2b708d6d51b99708f7e2342bfda484b717f03aa833bc83d9556",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.52.1.exe",
+    "size": 196306390,
+    "sha256": "d799e464075dfaed307d38f394da6997905f3b0349d3cc5a6b92fb3160dee4e3",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.0/warehouse-admin-console-setup-2.52.0.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/937480591",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.1/warehouse-admin-console-setup-2.52.1.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/937751617",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.0/warehouse-admin-console-setup-2.52.0.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.0/warehouse-admin-console-setup-2.52.0.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.0/warehouse-admin-console-setup-2.52.0.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.1/warehouse-admin-console-setup-2.52.1.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.1/warehouse-admin-console-setup-2.52.1.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.52.1/warehouse-admin-console-setup-2.52.1.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "NH4TbomB8JtiNuFL8TjyVg+9e/c1Qu2ApZN+BP/OctHXI15DdFQDGL3HIf2DkI7Cef1vK1ijo9GObcdF+32nBQ=="
+  "signature": "jEksp65IwlYbl2Hi3pi2Y6EpuUe5Wm02xZBA8w+59r44uSWCV6dfCrZ6uZrOR6zvJ+cGuC8oiL6pAhSKlST5DQ=="
 }
