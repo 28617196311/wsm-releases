@@ -1,25 +1,25 @@
 {
-  "version": "2.53.0",
-  "releasedAt": "2026-12-25T05:26:01.339Z",
+  "version": "2.54.0",
+  "releasedAt": "2026-12-25T09:56:05.950Z",
   "changelog": [
-    "系统管理端内置主机新增网页仓管端入库、出库及撤回指令执行能力：统一使用桌面端库存锁、待发料冻结校验、库存流水与入库 / 出库单据归档，支持留证照片与撤回必填原因",
-    "同步最新网页仓管端手机界面：新增入库开单、出库开单、出入库记录、记录搜索与详情、留证照片查看、库存可用量与待发料冻结显示",
-    "加强主机侧数据一致性：同一条指令重试不重复入队、不重复加减库存；库存锁与操作日志复用同一操作标识，中断后可自动对账恢复",
-    "系统管理端升至 2.53.0（内置最新 2.73.0 桌面端、手机端与网页仓管端页面）"
+    "同步最新手机仓管端与网页仓管端页面：底部新增第 6 个「领用」入口，支持拍照/选图上传纸质《物品领用单》离线 OCR 识别，也支持手动选料领用，识别结果人工核对后直接扣减可用库存并归档",
+    "领用单复用待发料冻结校验与库存锁，原单照片随单留存并可在出入库记录中查看详情原图、按「领用」筛选和撤回回补库存，普通出库记录与领用单清晰区分",
+    "同步领用单归档、幂等重试与撤回报文识别，网页仓管端提交领用后各端库存、流水与记录实时同步",
+    "系统管理端升至 2.54.0（内置最新 2.74.0 桌面端、手机端与网页仓管端页面）"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.53.0.exe",
-    "size": 196319638,
-    "sha256": "e1e5a58b75848b3b9b9e725999e8e717f80be6773b5dd92337dd3117b570cd9f",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.54.0.exe",
+    "size": 196325941,
+    "sha256": "8a1d0d7b33f5b80ed2c7a1464161ae3d490145b8f0fc894fce5ec0b3c669d9bd",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.53.0/warehouse-admin-console-setup-2.53.0.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/938717085",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.54.0/warehouse-admin-console-setup-2.54.0.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/939843153",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.53.0/warehouse-admin-console-setup-2.53.0.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.53.0/warehouse-admin-console-setup-2.53.0.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.53.0/warehouse-admin-console-setup-2.53.0.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.54.0/warehouse-admin-console-setup-2.54.0.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.54.0/warehouse-admin-console-setup-2.54.0.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.54.0/warehouse-admin-console-setup-2.54.0.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "UQKznTeXWE3HgmBnT1iTwIOmpnpIpBNlw+FB6FX72jOV8uqnBSKp1IqrO5umw3hdSlJrUnJyRqtHicwWXyTjBg=="
+  "signature": "/w/yVMllegBac0J8NU0YenQHjy7B070BthDX8Y3N5Cgvi2QHqWfICDgV6pU4dWJp+xwS8AoEO82/lEeS5U/GAw=="
 }
