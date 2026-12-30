@@ -1,23 +1,24 @@
 {
-  "version": "2.66.1",
-  "releasedAt": "2026-12-30T02:34:44.390Z",
+  "version": "2.67.0",
+  "releasedAt": "2026-12-30T02:55:13.876Z",
   "changelog": [
-    "同步 3D 货架长度相关修复：双联货架长度不同时旋转 90° 不再错开共享立柱，拖端点调长度按 Esc 可取消，选中状态长度徽标更清晰",
-    "系统管理端升至 2.66.1（内置最新 2.86.1 桌面端、手机端与网页仓管端页面）"
+    "同步 3D 布局自由度增强：货架长度支持 1~30 米与 0.1 米精度自由调整（Shift 0.5 米吸附），拖动货架 / 结构标识与方向键微调默认 0.1 米网格（Shift 0.5 米）",
+    "同步 3D 货架斜撑自适应分段与超短货架标签色条缩放",
+    "系统管理端升至 2.67.0（内置最新 2.87.0 桌面端、手机端与网页仓管端页面）"
   ],
   "installer": {
-    "fileName": "仓库货架管理 系统管理端 Setup 2.66.1.exe",
-    "size": 196524580,
-    "sha256": "3a13c573ea57459a3bcbc0b2b94661c8513afceb68280e22428e505d7c79fb82",
+    "fileName": "仓库货架管理 系统管理端 Setup 2.67.0.exe",
+    "size": 196525557,
+    "sha256": "17a3eee1d158f29da41b7053321ef14100ff99db501578f5860e697797fe2b9d",
     "mode": "github",
-    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.66.1/warehouse-admin-console-setup-2.66.1.exe",
-    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/968919542",
+    "downloadUrl": "https://github.com/28617196311/wsm-releases/releases/download/admin-v2.67.0/warehouse-admin-console-setup-2.67.0.exe",
+    "apiUrl": "https://api.github.com/repos/28617196311/wsm-releases/releases/assets/969002374",
     "mirrors": [
-      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.66.1/warehouse-admin-console-setup-2.66.1.exe",
-      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.66.1/warehouse-admin-console-setup-2.66.1.exe",
-      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.66.1/warehouse-admin-console-setup-2.66.1.exe"
+      "https://gh-proxy.com/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.67.0/warehouse-admin-console-setup-2.67.0.exe",
+      "https://ghfast.top/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.67.0/warehouse-admin-console-setup-2.67.0.exe",
+      "https://ghproxy.net/https://github.com/28617196311/wsm-releases/releases/download/admin-v2.67.0/warehouse-admin-console-setup-2.67.0.exe"
     ]
   },
   "signatureAlgorithm": "ed25519",
-  "signature": "mRYfF9Qmdz+eN1TQSOhG7rs5e8UkDq2XrkVZU5LxL4mgqs4byoAJEuSOzosK6+aKj+09kL/vThqxqWAnZ884Aw=="
+  "signature": "5aDgpBGzcJRMHq0zEmVHxWuHbmg9cFAuKxfeNpOEBR1QqmLMe0T1KEm+uj5IwwVHF8M1QYJJ1Oph4il/C1ztCQ=="
 }
